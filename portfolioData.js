@@ -6,8 +6,8 @@ window.portfolioData = {
     "title": "AI & Data Science Engineer",
     "email": "sanchitkandhare@gmail.com",
     "location": "Pune, Maharashtra, India",
-    "photo": "assets/images/profile.webp",
-    "resume": "assets/resume/Sanchit_Kandhare_Resume.pdf",
+    "photo": "profile.webp",
+    "resume": "Sanchit_Kandhare_Resume.pdf",
     "linkedin": "",
     "github": "",
     "instagram": ""
@@ -45,53 +45,29 @@ window.portfolioData = {
   "skills": [
     {
       "group": "Programming",
-      "items": [
-        "C",
-        "C++",
-        "Python",
-        "SQL"
-      ]
+      "items": ["C", "C++", "Python", "SQL"]
     },
     {
       "group": "Web Development",
-      "items": [
-        "HTML",
-        "CSS"
-      ]
+      "items": ["HTML", "CSS"]
     },
     {
       "group": "Tools & Other Skills",
-      "items": [
-        "Microsoft Word",
-        "Microsoft Excel",
-        "PowerPoint",
-        "Microsoft Access",
-        "MS-CIT",
-        "Data Analytics (Learning)"
-      ]
+      "items": ["Microsoft Word", "Microsoft Excel", "PowerPoint", "Microsoft Access", "MS-CIT", "Data Analytics (Learning)"]
     }
   ],
   "projects": [
     {
       "name": "City Pulse AI",
       "description": "An AI-based city exploration platform to discover tourist attractions, restaurants, hotels, budget-friendly places and safe navigation routes.",
-      "tags": [
-        "AI",
-        "City Exploration",
-        "Navigation"
-      ],
+      "tags": ["AI", "City Exploration", "Navigation"],
       "github": "",
       "demo": ""
     },
     {
       "name": "AI Loan Eligibility Checker",
       "description": "A Python-based system that evaluates loan eligibility using CIBIL score, monthly salary, existing EMI, income and other financial details.",
-      "tags": [
-        "Python",
-        "CIBIL Score",
-        "EMI",
-        "Eligibility"
-      ],
+      "tags": ["Python", "CIBIL Score", "EMI", "Eligibility"],
       "github": "",
       "demo": ""
     }
