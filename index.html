@@ -198,7 +198,36 @@ window.portfolioData = {
       "demo": ""
     }
   ],
-  "certificates": [],
+  "certificates": [
+    {
+        "title": "Introduction to Modern AI",
+        "organization": "Cisco Networking Academy",
+        "date": "Sep 2026",
+        "image": "cisco-introduction-to-modern-ai.jpg",
+        "link": "cisco-introduction-to-modern-ai.jpg"
+    },
+    {
+        "title": "Python with AI: Free Mini-Course",
+        "organization": "SkillEcted",
+        "date": "Oct 2026",
+        "image": "skillected-python-with-ai.jpg",
+        "link": "skillected-python-with-ai.jpg"
+    },
+    {
+        "title": "Introduction to Cybersecurity Awareness",
+        "organization": "HP LIFE (HP Foundation)",
+        "date": "Jun 2026",
+        "image": "hp-life-cybersecurity-awareness.jpg",
+        "link": "hp-life-cybersecurity-awareness.jpg"
+    },
+    {
+        "title": "Python for Data Science",
+        "organization": "NPTEL, IIT Madras",
+        "date": "Jan–Feb 2026",
+        "image": "nptel-python-for-data-science.jpg",
+        "link": "nptel-python-for-data-science.jpg"
+    }
+],
   "activities": [
     "Speech Competition Participation",
     "Content Writing",
@@ -295,7 +324,7 @@ window.portfolioData = {
     $("certificateEmpty").hidden = certs.length > 0;
     certs.forEach((cert) => {
       const card = document.createElement("article"); card.className = "certificate-card";
-      if (cert.image) { const img = document.createElement("img"); img.src = cert.image; img.alt = `${safeText(cert.title)} certificate`; img.loading = "lazy"; card.appendChild(img); }
+      if (cert.image) { const img = document.createElement("img"); img.src = cert.image; img.alt = `${safeText(cert.title)} certificate`; img.loading = "lazy"; img.style.cursor = "pointer"; img.addEventListener("click", () => window.open(cert.link || cert.image, "_blank", "noopener")); card.appendChild(img); }
       const title = document.createElement("h3"); title.textContent = safeText(cert.title);
       const org = document.createElement("p"); org.textContent = [cert.organization, cert.date].filter(Boolean).join(" · ");
       card.append(title, org);
